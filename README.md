@@ -1,4 +1,4 @@
-# DealForge
+# DealForge 
 
 DealForge pools buyers interested in the same car and gives dealerships a live, transparent leaderboard to compete for their business.
 
